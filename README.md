@@ -13,3 +13,4 @@ This project showcases a centralized website performance dashboard built using L
 Established a centralized reporting view, reduced manual reporting, and provided marketing stakeholders with better visibility into website engagement and potential buying signals.
 
 ## Final Output
+Website_Performance_Overview.png
