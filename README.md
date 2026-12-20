@@ -13,5 +13,6 @@ This project showcases a centralized website performance dashboard built using L
 Established a centralized reporting view, reduced manual reporting, and provided marketing stakeholders with better visibility into website engagement and potential buying signals.
 
 ## Dashboard Preview
-<img width="879" height="811" alt="2026_Project_LookerStudio_Website_Performance" src="https://github.com/user-attachments/assets/c060bb0e-73e9-4dca-9fca-3a03d7a143af" />
+<img width="879" height="811" alt="01_Website_Performance_Overview" src="https://github.com/user-attachments/assets/cd65e6c8-bd35-48fb-95f3-564dc95dd52a" />
+
 
